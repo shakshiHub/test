@@ -14,27 +14,33 @@ __File format(s):__ .csv
 __Original Compression:__ ZIP archive   
 __Stored format:__ Uncompressed CSV files in project directory  
 
+## Data Set Files
+1. atp_matches.csv
+2. atp_matches_qual_chall.csv
+3. atp_players.csv
+4. atp_rankings.csv
+
+
 ## Data Set Features
-__Row Counts:__ atp_matches.csv (193,337), atp_matches_qual_chall.csv (216,430), atp_players.csv (65,019), atp_rankings.csv (3,235,639)  
-__Column Counts:__ atp_matches.csv (49), atp_matches_qual_chall.csv (49), atp_players.csv (8), atp_rankings.csv (4)  
+__Row Counts:__ 193337, 216430, 65019, 3235639 respective to data set files 1-4     
+__Column Counts:__ 49, 49, 8, 4 respective to data set files 1-4    
 __Delimeters:__ Comma (,)   
-__Header Presence:__ All 4 files contain headers as the first line. Comma seperated.     
+__Header Presence:__ All 4 files contain headers as their first lines. Comma seperated.     
 __Encoding:__ ASCII text    
-__File Sizes:__ atp_matches.csv (34 MB), atp_matches_qual_chall.csv (39 MB), atp_players.csv (2.4 MB), atp_rankings.csv (71 MB)  
+__File Sizes:__ 34 MB, 39 MB, 2.4 MB, 71 MB respective to data set files 1-4
 
-__Quality Notes:__ 
+## Quality Notes:
 
-Most modern tournaments have all fields filled out. However, detailed match stats like aces (w_ace), double faults (w_df), match minutes, etc have much less data because that precise level of tracking did not start until the late 90s. The empty values occur due to older matches from the 70s and 80s which only recorded the final scores rather than the play-by-play details.
+* Most modern tournaments have all fields filled out. However, detailed match stats like aces (w_ace), double faults (w_df), match minutes, etc have less data because that precise level of tracking did not start until the late 90s. 
 
-Some winner / loser seeds columns may be blank which is expected as those are reserved for top players. 
+* Some winner / loser seeds columns may be blank which is expected as those are reserved for top players. 
 
-The winner / loser entry columns are mostly blank because the majority of players qualify for tournaments automatically through their world ranking. These columns only record special exceptions like Qualifiers (Q) or Wild Cards (WC). Since these cases are less common, the empty fields are expected and simply indicate that those players entered the tournament through the standard ranking process.
+* The winner / loser entry columns are mostly blank because the majority of players qualify for tournaments through the standard ranking process. These columns only record special exceptions like Qualifiers (Q) or Wild Cards (WC). Since these cases are less common, empty fields are to be expected.        
 
-__Anamoly ID's:__ 
+## Anamoly ID's 
 
-Most tournaments have a 3 or 4-digit code (like 2023-540 for Wimbledon). However, Davis Cup, for example, has a different format such as 2023-D015 or M-DC-2023-WG2-PO-EST-JAM-01.
+* Most tournaments have a 3 or 4-digit code (like 2023-540 for Wimbledon). However, Davis Cup, for example, has a different format such as 2023-D015 or M-DC-2023-WG2-PO-EST-JAM-01.
 
-It is also important to note the different formats for scoring which include 0-6 6-4 6-2 or 6-7(5) 7-6(3) 6-4 or even 5 set games. The number in parentheses is the loser’s tiebreaker score. 
+* It is also important to note the different formats for scoring which include 0-6 6-4 6-2 or 6-7(5) 7-6(3) 6-4 or even 5 set games. The number in parentheses is the loser’s tiebreaker score. 
 
-Overall this dataset contains key information for all tennis tournaments. It is important to account for small quirks and to distinguish between missing data due to historical reasons and meaningful blanks.
 
